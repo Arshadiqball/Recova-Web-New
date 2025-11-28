@@ -1,0 +1,429 @@
+manufacturer_id,model
+1,Camry
+1,Corolla
+1,Corolla Cross
+1,Crown
+1,Yaris
+1,Yaris Cross
+1,Prius
+1,Prius Prime
+1,bZ4X
+1,RAV4
+1,RAV4 Hybrid
+1,Highlander
+1,Grand Highlander
+1,4Runner
+1,Land Cruiser
+1,Sequoia
+1,Sienna
+1,Tacoma
+1,Tundra
+1,GR Supra
+1,GR86
+2,Fiesta
+2,Focus
+2,Fusion
+2,Taurus
+2,Mustang
+2,Mustang Mach-E
+2,EcoSport
+2,Escape
+2,Bronco Sport
+2,Bronco
+2,Edge
+2,Explorer
+2,Expedition
+2,Maverick
+2,Ranger
+2,F-150
+2,F-150 Lightning
+2,Super Duty F-250
+2,Transit
+3,1 Series
+3,2 Series
+3,3 Series
+3,4 Series
+3,5 Series
+3,7 Series
+3,8 Series
+3,X1
+3,X2
+3,X3
+3,X4
+3,X5
+3,X6
+3,X7
+3,i3
+3,i4
+3,i5
+3,i7
+3,iX
+3,Z4
+3,M2
+3,M3
+3,M4
+4,A-Class
+4,B-Class
+4,C-Class
+4,E-Class
+4,S-Class
+4,CLA
+4,CLS
+4,GLA
+4,GLB
+4,GLC
+4,GLE
+4,GLS
+4,G-Class
+4,EQE
+4,EQS
+4,EQB
+4,EQA
+4,AMG GT
+5,Fit
+5,Civic
+5,Accord
+5,Insight
+5,Clarity
+5,HR-V
+5,CR-V
+5,ZR-V
+5,Passport
+5,Pilot
+5,Odyssey
+5,Ridgeline
+6,Micra
+6,Versa
+6,Sentra
+6,Altima
+6,Maxima
+6,Leaf
+6,Juke
+6,Kicks
+6,Qashqai
+6,Rogue
+6,X-Trail
+6,Murano
+6,Pathfinder
+6,Armada
+6,Frontier
+6,Titan
+6,GT-R
+6,Z
+7,up!
+7,Polo
+7,Golf
+7,Golf Variant
+7,Jetta
+7,Passat
+7,Arteon
+7,Taigo
+7,T-Cross
+7,T-Roc
+7,Tiguan
+7,Atlas
+7,Touareg
+7,ID.3
+7,ID.4
+7,ID.5
+7,ID.7
+8,Spark
+8,Sonic
+8,Cruze
+8,Malibu
+8,Impala
+8,Camaro
+8,Corvette
+8,Bolt EV
+8,Trax
+8,Trailblazer
+8,Equinox
+8,Blazer
+8,Traverse
+8,Tahoe
+8,Suburban
+8,Colorado
+8,Silverado 1500
+8,Silverado 2500
+9,Picanto
+9,Rio
+9,Cerato/Forte
+9,Stinger
+9,K5/Optima
+9,Cadenza
+9,Soul
+9,Seltos
+9,Sportage
+9,Niro
+9,Sorento
+9,Telluride
+9,Carnival
+9,EV6
+9,EV9
+10,i10
+10,i20
+10,i30
+10,Accent
+10,Elantra
+10,Sonata
+10,Ioniq
+10,Ioniq 5
+10,Ioniq 6
+10,Venue
+10,Kona
+10,Tucson
+10,Santa Fe
+10,Palisade
+10,Staria
+10,Creta
+11,A1
+11,A3
+11,A4
+11,A5
+11,A6
+11,A7
+11,A8
+11,Q2
+11,Q3
+11,Q4 e-tron
+11,Q5
+11,Q7
+11,Q8
+11,Q8 e-tron
+11,TT
+11,R8
+11,e-tron GT
+12,718 Cayman
+12,718 Boxster
+12,911
+12,Taycan
+12,Panamera
+12,Macan
+12,Cayenne
+13,IS
+13,ES
+13,GS
+13,LS
+13,UX
+13,NX
+13,RX
+13,GX
+13,LX
+13,RC
+13,LC
+13,RZ
+14,XE
+14,XF
+14,XJ
+14,E-PACE
+14,F-PACE
+14,I-PACE
+14,F-TYPE
+15,Defender
+15,Discovery Sport
+15,Discovery
+15,Range Rover Evoque
+15,Range Rover Velar
+15,Range Rover Sport
+15,Range Rover
+15,Freelander (legacy)
+16,EX30
+16,EX90
+16,XC40
+16,XC60
+16,XC90
+16,C40
+16,S60
+16,S90
+16,V60
+16,V90
+17,Mazda2
+17,Mazda3
+17,Mazda6
+17,MX-5
+17,CX-3
+17,CX-30
+17,CX-5
+17,CX-50
+17,CX-60
+17,CX-70
+17,CX-90
+17,BT-50
+18,Impreza
+18,Legacy
+18,WRX
+18,BRZ
+18,Crosstrek/XV
+18,Forester
+18,Outback
+18,Ascent
+19,Mirage
+19,Attrage
+19,Lancer (legacy)
+19,Eclipse Cross
+19,Outlander
+19,Outlander PHEV
+19,ASX/RVR
+19,Pajero/Montero/Shogun
+19,Triton/L200
+20,296 GTB
+20,296 GTS
+20,Roma
+20,Roma Spider
+20,F8 Tributo
+20,SF90 Stradale
+20,SF90 Spider
+20,812 Superfast
+20,812 GTS
+20,Purosangue
+20,Daytona SP3
+21,Huracán
+21,Revuelto
+21,Aventador (legacy)
+21,Gallardo (legacy)
+21,Urus
+22,108
+22,208
+22,2008
+22,308
+22,408
+22,508
+22,5008
+22,3008
+22,Rifter
+22,Traveller
+23,Twingo
+23,Clio
+23,Captur
+23,Megane
+23,Austral
+23,Arkana
+23,Kadjar (legacy)
+23,Koleos
+23,Scénic
+23,Espace
+23,Talisman
+23,Zoe
+23,Megane E-Tech
+24,C1
+24,C3
+24,C3 Aircross
+24,C4
+24,ë-C4
+24,C4 X
+24,C5 Aircross
+24,C5 X
+24,Berlingo
+24,Spacetourer
+25,500
+25,500e
+25,500X
+25,Panda
+25,Tipo
+25,Punto (legacy)
+25,Multipla (legacy)
+25,Doblo
+25,Egea
+25,Toro
+25,Strada
+26,300
+26,Pacifica
+26,Pacifica Hybrid
+26,Voyager
+26,Aspen (legacy)
+27,Neon (legacy)
+27,Dart
+27,Charger
+27,Challenger
+27,Durango
+27,Hornet
+27,Journey (legacy)
+28,Renegade
+28,Compass
+28,Cherokee
+28,Grand Cherokee
+28,Wagoneer
+28,Grand Wagoneer
+28,Gladiator
+28,Wrangler
+29,Model S
+29,Model 3
+29,Model X
+29,Model Y
+29,Cybertruck
+29,Roadster (announced)
+30,Giulia
+30,Giulietta (legacy)
+30,Stelvio
+30,Tonale
+30,MiTo (legacy)
+30,4C (legacy)
+31,Cooper 3-Door
+31,Cooper 5-Door
+31,Clubman
+31,Countryman
+31,Convertible
+31,Aceman (announced)
+32,Continental GT
+32,Continental GTC
+32,Flying Spur
+32,Bentayga
+32,Mulsanne (legacy)
+33,Ghost
+33,Wraith (legacy)
+33,Dawn (legacy)
+33,Phantom
+33,Cullinan
+33,Spectre
+34,Ghibli
+34,Quattroporte
+34,GranTurismo
+34,GranCabrio
+34,Grecale
+34,Levante
+34,MC20
+35,Veyron (legacy)
+35,Chiron
+35,Divo
+35,Centodieci
+35,Mistral
+36,Vantage
+36,DB11
+36,DB12
+36,DBS
+36,Rapide (legacy)
+36,Valhalla (announced)
+36,DBX
+37,540C (legacy)
+37,570S (legacy)
+37,600LT (legacy)
+37,650S (legacy)
+37,720S
+37,765LT
+37,GT
+37,Artura
+37,P1 (legacy)
+38,Alto
+38,Swift
+38,Baleno
+38,Ignis
+38,Celerio
+38,Dzire
+38,Ciaz
+38,Vitara
+38,S-Cross
+38,Jimny
+38,Ertiga
+38,XL7
+38,Carry
+39,D-Max
+39,MU-X
+39,Trooper (legacy)
+39,Axiom (legacy)
+39,Ascender (legacy)
+39,VehiCROSS (legacy)
+40,9-3
+40,9-5
+40,9-4X
+40,900 (legacy)
+40,9000 (legacy)

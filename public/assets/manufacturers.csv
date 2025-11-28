@@ -1,0 +1,41 @@
+id,name,country,logo
+1,Toyota,Japan,toyota.png
+2,Ford,USA,ford.png
+3,BMW,Germany,bmw.png
+4,Mercedes-Benz,Germany,mercedes.png
+5,Honda,Japan,honda.png
+6,Nissan,Japan,nissan.png
+7,Volkswagen,Germany,volkswagen.png
+8,Chevrolet,USA,chevrolet.png
+9,Kia,South Korea,kia.png
+10,Hyundai,South Korea,hyundai.png
+11,Audi,Germany,audi.png
+12,Porsche,Germany,porsche.png
+13,Lexus,Japan,lexus.png
+14,Jaguar,UK,jaguar.png
+15,Land Rover,UK,landrover.png
+16,Volvo,Sweden,volvo.png
+17,Mazda,Japan,mazda.png
+18,Subaru,Japan,subaru.png
+19,Mitsubishi,Japan,mitsubishi.png
+20,Ferrari,Italy,ferrari.png
+21,Lamborghini,Italy,lamborghini.png
+22,Peugeot,France,peugeot.png
+23,Renault,France,renault.png
+24,Citroën,France,citroen.png
+25,Fiat,Italy,fiat.png
+26,Chrysler,USA,chrysler.png
+27,Dodge,USA,dodge.png
+28,Jeep,USA,jeep.png
+29,Tesla,USA,tesla.png
+30,Alfa Romeo,Italy,alfaromeo.png
+31,Mini,UK,mini.png
+32,Bentley,UK,bentley.png
+33,Rolls-Royce,UK,rollsroyce.png
+34,Maserati,Italy,maserati.png
+35,Bugatti,France,bugatti.png
+36,Aston Martin,UK,astonmartin.png
+37,McLaren,UK,mclaren.png
+38,Suzuki,Japan,suzuki.png
+39,Isuzu,Japan,isuzu.png
+40,Saab,Sweden,saab.png

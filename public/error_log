@@ -1,0 +1,45 @@
+[29-Oct-2022 06:58:47 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 06:59:52 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 06:59:52 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 07:03:42 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 07:03:49 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 07:03:49 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[29-Oct-2022 07:04:51 UTC] PHP Fatal error:  Cannot declare class App\Console\Commands\SendVerificationEmail, because the name is already in use in /home/jarsite/public_html/moda/app/Console/Commands/SendRegEmail.php on line 6
+[06-Jun-2025 11:27:43 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::products() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 138
+[11-Jun-2025 17:52:50 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::driver() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 192
+[11-Jun-2025 17:52:51 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::driver() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 192
+[11-Jun-2025 17:53:06 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::driver() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 192
+[11-Jun-2025 17:53:22 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::driver() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 192
+[11-Jun-2025 17:53:36 UTC] PHP Fatal error:  Cannot redeclare App\Models\OrderModel::driver() in /home/dxbitprojects/public_html/auto_splash/app/Models/OrderModel.php on line 192
+[11-Jun-2025 19:16:15 UTC] PHP Fatal error:  Cannot use isset() on the result of an expression (you can use "null !== expression" instead) in /home/dxbitprojects/public_html/auto_splash/storage/framework/views/d99690b06ff35a96f1cdb89fcbed098c6a254ec5.php on line 158
+[16-Jun-2025 13:45:39 UTC] PHP Fatal error:  Can't use method return value in write context in /home/dxbitprojects/public_html/auto_splash/app/Http/Controllers/Api/v1/Products.php on line 92
+[16-Jun-2025 13:45:53 UTC] PHP Fatal error:  Can't use method return value in write context in /home/dxbitprojects/public_html/auto_splash/app/Http/Controllers/Api/v1/Products.php on line 92
+[21-Jun-2025 10:02:51 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:02:51 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:02 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:06 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:15 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:17 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:20 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:21 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:32 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:36 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:40 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:47 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:03:51 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 389
+[21-Jun-2025 10:05:13 UTC] PHP Parse error:  syntax error, unexpected token "}" in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 423
+[21-Jun-2025 10:05:17 UTC] PHP Parse error:  syntax error, unexpected token "}" in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 423
+[21-Jun-2025 10:05:21 UTC] PHP Parse error:  syntax error, unexpected token "}" in /home/dxbitprojects/public_html/auto_splash/app/Helpers/custom_helper.php on line 423
+[11-Nov-2025 13:07:18 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/autosplash/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/autosplash/public/index.php on line 34
+[11-Nov-2025 13:07:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/autosplash/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/dxbitprojects/public_html/autosplash/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/autosplash/public/index.php on line 34
+[11-Nov-2025 13:09:10 UTC] PHP Warning:  require(/home/dxbitprojects/public_html/autosplash/public/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/dxbitprojects/public_html/autosplash/public/index.php on line 34
+[11-Nov-2025 13:09:10 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/dxbitprojects/public_html/autosplash/public/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/dxbitprojects/public_html/autosplash/public/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/autosplash/public/index.php on line 34
+[11-Nov-2025 13:10:12 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/dxbitprojects/public_html/autosplash/vendor/composer/platform_check.php on line 28
+[11-Nov-2025 13:11:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/dxbitprojects/public_html/autosplash/vendor/composer/platform_check.php on line 28
+[24-Nov-2025 18:08:13 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/dxbitprojects/public_html/recova_web/vendor/composer/platform_check.php on line 28

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no">
+    <title>{{env('APP_NAME')}} | Payment Failed </title>
+    <link rel="apple-touch-icon" sizes="57x57" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('') }}admin-assets/assets/img/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="{{ asset('') }}admin-assets/assets/img/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('') }}admin-assets/assets/img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="{{ asset('') }}admin-assets/assets/img/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('') }}admin-assets/assets/img/favicon/favicon-16x16.png">
+    <link rel="manifest" href="{{ asset('') }}admin-assets/assets/img/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="{{ asset('') }}admin-assets/assets/img/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <link href='https://fonts.googleapis.com/css?family=Open+Sans:400,600,700' rel='stylesheet' type='text/css'>
+    <link href="{{ asset('admin-assets/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet" type="text/css" />
+    <link href="{{ asset('admin-assets/assets/css/plugins.css') }}" rel="stylesheet" type="text/css" />
+    <link href="{{ asset('admin-assets/assets/css/users/login-3.css') }}" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="{{ asset('admin-assets/plugins/jqvalidation/custom-jqBootstrapValidation.css') }}">
+    <link href="{{ asset('admin-assets/plugins/notification/toastr/toastr.min.css') }}" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style type="text/css">
+        .invalid-feedback{
+            color: red;
+            display: block;
+        }
+        .form-login{
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.125);
+        }
+        /* .form-login .btn{
+            margin-top: 30px;
+        } */
+        /* Change the white to any color */
+        /*input:-webkit-autofill,*/
+        /*input:-webkit-autofill:hover, */
+        /*input:-webkit-autofill:focus, */
+        /*input:-webkit-autofill:active{*/
+        /*    -webkit-box-shadow: 0 0 0 30px white inset !important;*/
+        /*}*/
+        .btn{
+            padding: 13px 10px;
+        }
+        .error {
+            color: #e7515a !important;
+        }
+    </style>
+
+</head>
+<!--<body class="login" style="background: url('{{ asset('') }}admin-assets/assets/img/bg-1920x1080.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">-->
+    <body class="login" style="background: url('{{ asset('') }}admin-assets/assets/img/bg-1920x1080.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+    <form method="POST" class="form-login" action="">
+        @csrf
+        <input type="hidden" name="admin" value="1">
+        <div class="row">
+            <div class="col-md-12 text-center mb-4">
+                <img alt="logo" src="{{ asset('') }}admin-assets/assets/img/logo.png" style="height: 80px;" class="theme-logo">
+            </div>
+            <div class="col-md-12">
+
+                <span class="alert alert-danger" role="alert">
+                        <strong>Payment Failed. Please try again</strong>
+                </span>
+            </div>
+
+        </div>
+    </form>
+
+    <!-- BEGIN GLOBAL MANDATORY SCRIPTS -->
+    <script src="{{ asset('admin-assets/assets/js/libs/jquery-3.1.1.min.js') }}"></script>
+    <script src="{{ asset('admin-assets/bootstrap/js/popper.min.js') }}"></script>
+    <script src="{{ asset('admin-assets/bootstrap/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('admin-assets/plugins/jqvalidation/jqBootstrapValidation-1.3.7.min.js') }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.js"></script>
+    <script src="{{ asset('admin-assets/plugins/notification/toastr/toastr.min.js') }}"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/js/all.min.js" integrity="sha512-8pHNiqTlsrRjVD4A/3va++W1sMbUHwWxxRPWNyVlql3T+Hgfd81Qc6FC5WMXDC+tSauxxzp1tgiAvSKFu1qIlA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        // Toaster options
+        toastr.options = {
+            "closeButton": false,
+            "debug": false,
+            "newestOnTop": false,
+            "progressBar": false,
+            "rtl": false,
+            "positionClass": "toast-top-right",
+            "preventDuplicates": false,
+            "onclick": null,
+            "showDuration": 300,
+            "hideDuration": 1000,
+            "timeOut": 2000,
+            "extendedTimeOut": 1000,
+            "showEasing": "swing",
+            "hideEasing": "linear",
+            "showMethod": "fadeIn",
+            "hideMethod": "fadeOut"
+        }
+
+        $(document).ready(function() {
+        @if (\Session::has('error') && \Session::get('error') != null)
+            toastr["error"]("{{\Session::get('error')}}");
+        @endif
+
+        })
+        $(".form-login").submit(function(e) {
+            e.preventDefault();
+        }).validate({
+            rules: {
+                username: {
+                    required: true,
+                    email: true
+                },
+                password: "required"
+            },
+            messages: {
+                username: {
+                    required: "Password field is required",
+                    email: "Please enter valid email address"
+                },
+                password: "User name field is required"
+            },
+            submitHandler: function(form) {
+                $.ajax({
+                    type:'POST',
+                    url: "{{ route("admin.check_login")}}",
+                    data:{
+                        '_token': $('input[name=_token]').val(),
+                        'email': $("#email").val(),
+                        'password': $("#password").val(),
+                        'timezone': Intl.DateTimeFormat().resolvedOptions().timeZone
+                    },
+                    success: function(response) {
+                        if(response.success){
+                            toastr["success"](response.message);
+                            setTimeout(function(){
+                                window.location.href = "{{ route("admin.dashboard")}}";
+                            }, 1000);
+
+                        } else {
+                            toastr["error"](response.message);
+                        }
+                    }
+                });
+            }
+        });
+        function password_show_hide() {
+        var x = document.getElementById("password");
+        var show_eye = document.getElementById("show_eye");
+        var hide_eye = document.getElementById("hide_eye");
+        hide_eye.classList.remove("d-none");
+        if (x.type === "password") {
+            x.type = "text";
+            show_eye.style.display = "none";
+            hide_eye.style.display = "block";
+        } else {
+            x.type = "password";
+            show_eye.style.display = "block";
+            hide_eye.style.display = "none";
+        }
+    }
+    </script>
+
+    <!-- END GLOBAL MANDATORY SCRIPTS -->
+</body>
+</html>
